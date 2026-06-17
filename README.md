@@ -37,9 +37,8 @@ NowAgo is a habit and quit tracking app built around simplicity, clarity, and pr
 
 - Website: https://nowago.app/
 - App Store: https://apps.apple.com/es/app/nowago-habit-quit-tracker/id6744716317
-- Portfolio page: https://roqd.one/p/nowago
+- Portfolio page: https://stargap.one/products/nowago
 - GitHub repo: https://github.com/roqd-one/nowago
-- Main portfolio: https://roqd.one/
 - GitHub profile: https://github.com/roqd-one
 
 ## Suggested GitHub topics
@@ -70,8 +69,6 @@ NowAgo is actively developed, but the application source code is private.
 - [AirMQTT](https://github.com/roqd-one/airmqtt-app)
 - [PostFox](https://github.com/roqd-one/postfox)
 - [AlcoList](https://github.com/roqd-one/alcolist)
-- [OrbiDeck](https://github.com/roqd-one/orbideck)
+- [StoreProof](https://github.com/roqd-one/storeproof)
 - [LumiGap](https://github.com/roqd-one/lumigap-poker-ai)
 
----
-Part of the public product portfolio at https://roqd.one/
